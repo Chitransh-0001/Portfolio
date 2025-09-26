@@ -1,0 +1,9 @@
+body { margin:0; font-family: Arial,sans-serif; background:#f0f0f0; }
+header { display:flex; justify-content:space-between; padding:20px 50px; background:#222; color:#fff; }
+header nav a { color:#fff; margin-left:15px; text-decoration:none; }
+.hero { text-align:center; padding:70px 20px; background:#00adb5; color:#fff; }
+.hero button { padding:10px 20px; margin-top:20px; background:#fff; color:#00adb5; border:none; border-radius:5px; cursor:pointer; }
+.features { padding:30px; text-align:center; }
+.features ul { list-style:none; }
+.features li { background:#fff; margin:10px auto; padding:15px; max-width:300px; border-radius:8px; }
+footer { background:#222; color:#fff; text-align:center; padding:10px; margin-top:20px; }
